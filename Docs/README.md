@@ -1,6 +1,6 @@
 # Software Engineer Standards
 
-[Version: 0.1.41](https://github.com/StoicDreams/SoftwareEngineerStandards)
+[Version: 0.1.42](https://github.com/StoicDreams/SoftwareEngineerStandards)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
