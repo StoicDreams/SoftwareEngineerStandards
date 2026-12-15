@@ -22,5 +22,11 @@
     "icon": "image",
     "url": "/899854ab-ddff-4c2b-bd2f-a19098c31a37",
     "children": null
+  },
+  {
+    "name": "Previews",
+    "icon": "grid|theme:warning|shade:tri|fill",
+    "url": "/1550cf33-c5d6-4181-9007-511d6f489e34",
+    "children": null
   }
 ]
